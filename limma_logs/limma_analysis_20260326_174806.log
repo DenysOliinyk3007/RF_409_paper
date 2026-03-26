@@ -1,0 +1,71 @@
+2026-03-26 17:48:06,638 - INFO - ======================================================================
+2026-03-26 17:48:06,638 - INFO - LIMMA ANALYSIS WORKFLOW
+2026-03-26 17:48:06,638 - INFO - ======================================================================
+2026-03-26 17:48:06,638 - INFO - Auto-aligning expression data to metadata order...
+2026-03-26 17:48:06,642 - INFO - Expression data reordered: (27250, 24)
+2026-03-26 17:48:06,642 - INFO - ======================================================================
+2026-03-26 17:48:06,642 - INFO - CREATING DESIGN MATRIX
+2026-03-26 17:48:06,642 - INFO - ======================================================================
+2026-03-26 17:48:06,671 - INFO - Creating groups from: ['group_id']
+2026-03-26 17:48:06,672 - INFO - Found 6 unique groups (after filtering)
+2026-03-26 17:48:06,672 - INFO - Converting to R-valid names
+2026-03-26 17:48:06,694 - INFO - Design matrix: (24, 6)
+2026-03-26 17:48:06,706 - INFO - Expression data filtered to 24 remaining samples
+2026-03-26 17:48:06,706 - INFO - Validating sample order alignment...
+2026-03-26 17:48:07,241 - INFO - Converted: expression 27250 × 24, design 24 × 6
+2026-03-26 17:48:07,274 - INFO - Model fitted without blocking
+2026-03-26 17:48:07,410 - INFO - Empirical Bayes applied (trend=True, robust=True)
+2026-03-26 17:48:07,411 - INFO - ======================================================================
+2026-03-26 17:48:07,411 - INFO - Creating contrasts
+2026-03-26 17:48:07,411 - INFO - Created 15 total contrasts
+2026-03-26 17:48:07,411 - INFO - Testing 15 regular contrasts + 0 trajectory F-tests
+2026-03-26 17:48:07,411 - INFO - FDR correction mode: GLOBAL across all contrasts
+2026-03-26 17:48:07,411 - INFO - Building contrast matrix for all regular contrasts simultaneously...
+2026-03-26 17:48:07,413 - INFO - Contrast matrix: 6 groups × 15 regular contrasts
+2026-03-26 17:48:07,716 - INFO - Empirical Bayes moderation applied to all contrasts simultaneously
+2026-03-26 17:48:07,716 - INFO - Extracting: INS_10min_100nm_vs_INS_60min_100nm
+2026-03-26 17:48:07,767 - INFO - Extracting: INS_10min_100nm_vs_NT_10min_100nm
+2026-03-26 17:48:07,816 - INFO - Extracting: INS_10min_100nm_vs_NT_60min_100nm
+2026-03-26 17:48:07,850 - INFO - Extracting: INS_10min_100nm_vs_RF-409_10min_100nm
+2026-03-26 17:48:07,897 - INFO - Extracting: INS_10min_100nm_vs_RF-409_60min_100nm
+2026-03-26 17:48:07,972 - INFO - Extracting: INS_60min_100nm_vs_NT_10min_100nm
+2026-03-26 17:48:08,007 - INFO - Extracting: INS_60min_100nm_vs_NT_60min_100nm
+2026-03-26 17:48:08,065 - INFO - Extracting: INS_60min_100nm_vs_RF-409_10min_100nm
+2026-03-26 17:48:08,101 - INFO - Extracting: INS_60min_100nm_vs_RF-409_60min_100nm
+2026-03-26 17:48:08,157 - INFO - Extracting: NT_10min_100nm_vs_NT_60min_100nm
+2026-03-26 17:48:08,205 - INFO - Extracting: NT_10min_100nm_vs_RF-409_10min_100nm
+2026-03-26 17:48:08,252 - INFO - Extracting: NT_10min_100nm_vs_RF-409_60min_100nm
+2026-03-26 17:48:08,287 - INFO - Extracting: NT_60min_100nm_vs_RF-409_10min_100nm
+2026-03-26 17:48:08,333 - INFO - Extracting: NT_60min_100nm_vs_RF-409_60min_100nm
+2026-03-26 17:48:08,386 - INFO - Extracting: RF-409_10min_100nm_vs_RF-409_60min_100nm
+2026-03-26 17:48:08,425 - INFO - Applying global FDR correction across all contrasts...
+2026-03-26 17:48:08,739 - INFO - Global FDR applied: 408750 total tests (features × contrasts)
+2026-03-26 17:48:08,739 - INFO -   INS_10min_100nm_vs_INS_60min_100nm: 3480 significant features
+2026-03-26 17:48:08,752 - INFO -   INS_10min_100nm_vs_NT_10min_100nm: 3813 significant features
+2026-03-26 17:48:08,752 - INFO -   INS_10min_100nm_vs_NT_60min_100nm: 4756 significant features
+2026-03-26 17:48:08,752 - INFO -   INS_10min_100nm_vs_RF-409_10min_100nm: 143 significant features
+2026-03-26 17:48:08,752 - INFO -   INS_10min_100nm_vs_RF-409_60min_100nm: 3105 significant features
+2026-03-26 17:48:08,752 - INFO -   INS_60min_100nm_vs_NT_10min_100nm: 5346 significant features
+2026-03-26 17:48:08,755 - INFO -   INS_60min_100nm_vs_NT_60min_100nm: 3787 significant features
+2026-03-26 17:48:08,755 - INFO -   INS_60min_100nm_vs_RF-409_10min_100nm: 3818 significant features
+2026-03-26 17:48:08,755 - INFO -   INS_60min_100nm_vs_RF-409_60min_100nm: 792 significant features
+2026-03-26 17:48:08,755 - INFO -   NT_10min_100nm_vs_NT_60min_100nm: 1933 significant features
+2026-03-26 17:48:08,755 - INFO -   NT_10min_100nm_vs_RF-409_10min_100nm: 3967 significant features
+2026-03-26 17:48:08,755 - INFO -   NT_10min_100nm_vs_RF-409_60min_100nm: 5274 significant features
+2026-03-26 17:48:08,757 - INFO -   NT_60min_100nm_vs_RF-409_10min_100nm: 4988 significant features
+2026-03-26 17:48:08,757 - INFO -   NT_60min_100nm_vs_RF-409_60min_100nm: 4428 significant features
+2026-03-26 17:48:08,757 - INFO -   RF-409_10min_100nm_vs_RF-409_60min_100nm: 3280 significant features
+2026-03-26 17:48:08,763 - INFO - Consolidating results into single DataFrame...
+2026-03-26 17:48:09,051 - INFO - Consolidated DataFrame: 408750 rows (27250 features × 15 contrasts)
+2026-03-26 17:48:09,051 - INFO - Significant results: 52910 (11413 unique features)
+2026-03-26 17:48:09,051 - INFO - ======================================================================
+2026-03-26 17:48:09,051 - INFO - PIPELINE SUMMARY
+2026-03-26 17:48:09,051 - INFO - ======================================================================
+2026-03-26 17:48:09,051 - INFO - Groups: 6
+2026-03-26 17:48:09,051 - INFO - Contrasts tested: 15
+2026-03-26 17:48:09,051 - INFO - Features: 27250
+2026-03-26 17:48:09,051 - INFO - Total rows: 408750
+2026-03-26 17:48:09,051 - INFO - Significant results: 52910
+2026-03-26 17:48:09,051 - INFO - Correlation: None
+2026-03-26 17:48:09,051 - INFO - Log file: limma_logs\limma_analysis_20260326_174806.log
+2026-03-26 17:48:09,051 - INFO - ======================================================================
